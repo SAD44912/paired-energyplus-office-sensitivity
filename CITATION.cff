@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite the associated ICCREM 2026 paper."
+title: "Paired EnergyPlus Office-Building Sensitivity Analysis: Reproducibility Materials"
+type: dataset
+version: 1.0.0
+date-released: 2026-08-23
+authors:
+  - family-names: Sun
+    given-names: Zhuang
+  - family-names: Li
+    given-names: Wei
+repository-code: "https://github.com/SAD44912/paired-energyplus-office-sensitivity"
+url: "https://github.com/SAD44912/paired-energyplus-office-sensitivity"

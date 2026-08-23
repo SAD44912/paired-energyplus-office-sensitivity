@@ -1,0 +1,39 @@
+{
+  "paper_title": "Sensitivity Analysis of Energy-Efficiency Parameters for a Reference Office Building under the Climate Conditions of Three Chinese Cities",
+  "repository_url": "https://github.com/SAD44912/paired-energyplus-office-sensitivity",
+  "repository_version": "1.0.0",
+  "energyplus_version": "26.1.0",
+  "energyplus_build": "6f2e40d102",
+  "operating_system": "Windows 11 Home, 64-bit, build 26200",
+  "reference_idf": "ASHRAE901_OfficeMedium_STD2019_Denver.idf",
+  "simulation_period": "January 1 to December 31 of the synthetic reference year",
+  "random_seed": 20260720,
+  "lhs": {
+    "implementation": "scipy.stats.qmc.LatinHypercube",
+    "dimensions": 8,
+    "points_per_city": 200,
+    "scramble": true,
+    "strength": 1,
+    "marginals": "independent continuous uniform",
+    "correlation_constraints": "none"
+  },
+  "weather": {
+    "files_redistributed": false,
+    "note": "Obtain the named CSWD EPW files from an authorized source and verify their SHA-256 checksums.",
+    "Harbin": {
+      "station_id": "509530",
+      "file": "CHN_Heilongjiang.Harbin.509530_CSWD.epw",
+      "sha256": "C6A8AB7F08E540E14853950BC5808BEF042D2007ACB19064B8B491B8C5B1C30F"
+    },
+    "Shanghai": {
+      "station_id": "583620",
+      "file": "CHN_Shanghai.Shanghai.583620_CSWD.epw",
+      "sha256": "ABA93C03542042B4DA278198119F5B6966AFF75E1B2C1EB04ACD749F5E5671F3"
+    },
+    "Guangzhou": {
+      "station_id": "592870",
+      "file": "CHN_Guangdong.Guangzhou.592870_CSWD.epw",
+      "sha256": "8ABA1405CF372B1266858ED2455D3B45D43A20315F9E450E72373D5A70B4A026"
+    }
+  }
+}
